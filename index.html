@@ -4,6 +4,43 @@
 
     </head>
     <body>
-    <img src="Tung.png" alt="A person wearing dark sunglasses and a dark shirt faces the camera with a neutral expression. They are in a dim indoor setting with a plain, shadowy background; no text is visible.">
+        <img class="anh1" src = "Tung.png" onclick="tangDiem()">
+        <div class="diem-so">Điểm: <span id ="so-diem">0</span></div>
+
+        <script>
+            let diem = 0;
+            function tangDiem() {
+                diem++;
+                document.getElementById("so-diem").innerText = diem;
+            }
+        </script>
+
     </body>
+    <style>
+        body{
+            background-color :gray;
+        }
+        .anh1 {
+            width: 200px;
+            max-width: 90%;
+            display: block;
+            margin: 200px auto 20px;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .anh1:hover {
+            transform: scale(1.3);
+        }
+        .anh1:active{
+            transform: scale(0.95)
+        }
+        .diem-so{
+            text-align: center;
+            font-size: 24px;
+            color:cyan;
+            font-weight: bold;
+            margin-top: 30px;
+        }
+    </style>
 </html>
